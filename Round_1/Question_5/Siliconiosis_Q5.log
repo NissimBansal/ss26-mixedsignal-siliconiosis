@@ -1,6 +1,6 @@
 LTspice 24.1.10 for Windows
 Circuit: D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round_1\Question_5\Siliconiosis_Q5.net
-Start Time: Sat Nov 28 17:04:26 2026
+Start Time: Sat Nov 28 17:10:13 2026
 solver = Normal
 Maximum thread count: 24
 tnom = 27
@@ -26,7 +26,7 @@ Gmin = 2.70769e-13
 Gmin = 0
 Gmin stepping succeeded in finding the operating point.
 
-Total elapsed time: 163.183 seconds.
+Total elapsed time: 149.189 seconds.
 
 Files loaded:
 D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round_1\Question_5\Siliconiosis_Q5.net

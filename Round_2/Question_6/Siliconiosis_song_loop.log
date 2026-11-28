@@ -1,6 +1,6 @@
 LTspice 24.1.10 for Windows
 Circuit: D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round_2\Question_6\Siliconiosis_song_loop.net
-Start Time: Sat Nov 28 16:54:19 2026
+Start Time: Sat Nov 28 17:18:27 2026
 solver = Normal
 Maximum thread count: 24
 tnom = 27
@@ -26,7 +26,7 @@ Gmin = 2.70769e-13
 Gmin = 0
 Gmin stepping succeeded in finding the operating point.
 
-Total elapsed time: 547.655 seconds.
+Total elapsed time: 429.872 seconds.
 
 Files loaded:
 D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round_2\Question_6\Siliconiosis_song_loop.net
