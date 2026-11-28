@@ -1,0 +1,15 @@
+LTspice 24.1.10 for Windows
+Circuit: D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round2\05_bipolar_beacon\Siliconiosis_beacon.net
+Start Time: Sat Nov 28 13:31:29 2026
+solver = Normal
+Maximum thread count: 24
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 15.095 seconds.
+
+Files loaded:
+D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round2\05_bipolar_beacon\Siliconiosis_beacon.net
+C:\Users\Nissim\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+
