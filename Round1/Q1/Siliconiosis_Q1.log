@@ -1,13 +1,13 @@
 LTspice 24.1.10 for Windows
 Circuit: D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round1\Q1\Siliconiosis_Q1.net
-Start Time: Sat Nov 28 12:16:08 2026
+Start Time: Sat Nov 28 14:38:10 2026
 solver = Normal
 Maximum thread count: 24
 tnom = 27
 temp = 27
 method = trap
 Direct Newton iteration for .op point succeeded.
-Total elapsed time: 0.058 seconds.
+Total elapsed time: 0.102 seconds.
 
 Files loaded:
 D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round1\Q1\Siliconiosis_Q1.net
