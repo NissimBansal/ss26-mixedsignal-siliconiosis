@@ -27,3 +27,7 @@ The brain reads the comparator answer ~18 µs after each new guess.
 |------|-------------|
 | `Siliconiosis_Q4.asc` | LTspice circuit |
 | `Siliconiosis_Q4.png` | Simulation output |
+
+## Simulation Output
+
+![Simulation Output](Siliconiosis_Q4.png)

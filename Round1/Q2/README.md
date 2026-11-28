@@ -26,3 +26,7 @@ $$\text{OUT} = (\text{code} - 32) \times 50\text{ mV}$$
 |------|-------------|
 | `Siliconiosis_Q2.asc` | LTspice circuit |
 | `Siliconiosis_Q2.png` | Simulation output |
+
+## Simulation Output
+
+![Simulation Output](Siliconiosis_Q2.png)

@@ -22,3 +22,9 @@ Build a 3-bit flash Analog-to-Digital Converter in LTspice. The circuit reads an
 | `Siliconiosis_Q3_bonus.asc` | Bonus variant |
 | `Siliconiosis_Q3.png` | Simulation output |
 | `Siliconiosis_Q3_bonus.png` | Bonus simulation output |
+
+## Simulation Output
+
+![Simulation Output](Siliconiosis_Q3.png)
+
+![Bonus Simulation Output](Siliconiosis_Q3_bonus.png)

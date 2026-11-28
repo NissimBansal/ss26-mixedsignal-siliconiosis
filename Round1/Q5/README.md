@@ -25,3 +25,7 @@ song.wav → Q4 SAR ADC → 6-bit codes → Q2 Bipolar DAC → out.wav
 | `Siliconiosis_Q5.png` | Simulation output |
 | `practice.wav` | Input audio |
 | `out.wav` | Reconstructed audio output |
+
+## Simulation Output
+
+![Simulation Output](Siliconiosis_Q5.png)
