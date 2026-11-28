@@ -31,6 +31,22 @@ LTspice-based mixed-signal design challenge — building DACs, ADCs, and audio c
 
 ---
 
+## Circuit Summary
+
+| Question | Topology | Op-amps | Key Components |
+|----------|----------|---------|----------------|
+| R1 Q1 | R-2R Ladder DAC | 1 | E24 resistors (10k, 20k) |
+| R1 Q2 | R-2R + Inverting Amp | 1 | E24 resistors, VREF = 3.2V |
+| R1 Q3 | Flash ADC | 7 (open-loop comparators) | Resistor ladder (10k) |
+| R1 Q4 | SAR ADC (DAC + comparator) | 1 | E24 resistors, SAR brain provided |
+| R1 Q5 | Full codec (Q4 + Q2) | 2 | Capacitors, 8kSps, 6-bit |
+| R2 Q3 | Q1 DAC × XY plot | 1 | — |
+| R2 Q4 | Q3 Flash ADC | 7 | Octal decode |
+| R2 Q5 | Q2 Bipolar DAC | 1 | Morse decode |
+| R2 Q6 | Q5 codec | 2 | Spectrogram decode |
+
+---
+
 ## Tools
 
 - [LTspice](https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html) — circuit simulation

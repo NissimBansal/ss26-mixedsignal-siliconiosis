@@ -1,32 +1,32 @@
-# Q2 · 6-bit Bipolar DAC
+# Q2 — 6-bit Bipolar DAC
 
-> **Bits & Volts — Round 1**
+**Round 1 · Bits & Volts**
 
-## Overview
+## What it does
+Takes a 6-bit input `D5…D0` and outputs a bipolar voltage:
+`OUT = (code − 32) × 50 mV` → ranges from −1.60 V (code 0) to +1.55 V (code 63)
 
-Build a 6-bit bipolar DAC in LTspice. Takes a 6-bit input `D5…D0` and produces:
+## Circuit Details
 
-$$\text{OUT} = (\text{code} - 32) \times 50\text{ mV}$$
-
-| Code | Output   |
-|------|----------|
-| 0    | −1.60 V  |
-| 32   |  0.00 V  |
-| 63   | +1.55 V  |
-
-## Constraints
-
-- Load: **10 kΩ**
-- Reference: **VREF = 3.2 V** provided
-- Components: **E24 resistors only**, up to **3 op-amps**
+| Parameter | Value |
+|-----------|-------|
+| Topology | R-2R Ladder + inverting summing amplifier |
+| Op-amps used | **1** (UniversalOpAmp2) |
+| Resistors | E24 series only (10 kΩ, 20 kΩ) |
+| Reference | VREF = 3.2 V |
+| Load | 10 kΩ |
+| Supply | VCC = +5 V, VEE = −5 V |
+| Resolution | 6-bit (64 levels) |
+| Step size | 50 mV/LSB |
 
 ## Files
 
 | File | Description |
 |------|-------------|
-| `Siliconiosis_Q2.asc` | LTspice circuit |
-| `Siliconiosis_Q2.png` | Simulation output |
+| `Siliconiosis_Q2.asc` | LTspice schematic |
+| `Siliconiosis_Q2.log` | Simulation log (c0–c63 measurements) |
+| `Siliconiosis_Q2.png` | Output waveform |
 
-## Simulation Output
+## Output
 
 ![Simulation Output](Siliconiosis_Q2.png)

@@ -1,30 +1,36 @@
-# Q3 · 3-bit Flash ADC
+# Q3 — 3-bit Flash ADC
 
-> **Bits & Volts — Round 1**
+**Round 1 · Bits & Volts**
 
-## Overview
+## What it does
+Reads an input voltage VIN (0–3.2 V) and drives 7 comparator outputs T1…T7.
+Output `Tk` goes HIGH when `VIN > k × 0.4 V`. The count of HIGH outputs gives the digital code (0–7).
 
-Build a 3-bit flash Analog-to-Digital Converter in LTspice. The circuit reads an input voltage `VIN` (0–3.2 V) and drives **seven comparator outputs** `T1…T7`:
+## Circuit Details
 
-- Output `Tk` is **HIGH** when `VIN > k × 0.4 V`, **LOW** otherwise
-- The count of HIGH outputs gives the digital code (0–7)
-
-## Constraints
-
-- Input range: **0 to 3.2 V**
-- Components: **E24 resistors only**, up to **7 op-amps** (used open-loop as comparators)
+| Parameter | Value |
+|-----------|-------|
+| Topology | Flash ADC (parallel comparators) |
+| Op-amps used | **7** (UniversalOpAmp2 — open-loop as comparators) |
+| Resistors | E24 series only (10 kΩ resistor ladder for reference taps) |
+| Reference | VREF = 3.2 V |
+| Input range | 0 to 3.2 V |
+| Supply | VCC = +5 V, VEE = −5 V |
+| Resolution | 3-bit (8 levels) |
+| Threshold step | 400 mV per level |
 
 ## Files
 
 | File | Description |
 |------|-------------|
-| `Siliconiosis_Q3.asc` | Main LTspice circuit |
+| `Siliconiosis_Q3.asc` | Main LTspice schematic |
 | `Siliconiosis_Q3_bonus.asc` | Bonus variant |
-| `Siliconiosis_Q3.png` | Simulation output |
-| `Siliconiosis_Q3_bonus.png` | Bonus simulation output |
+| `Siliconiosis_Q3.log` | Simulation log |
+| `Siliconiosis_Q3.png` | Main output |
+| `Siliconiosis_Q3_bonus.png` | Bonus output |
 
-## Simulation Output
+## Output
 
 ![Simulation Output](Siliconiosis_Q3.png)
 
-![Bonus Simulation Output](Siliconiosis_Q3_bonus.png)
+![Bonus Output](Siliconiosis_Q3_bonus.png)

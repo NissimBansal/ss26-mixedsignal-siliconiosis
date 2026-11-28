@@ -1,8 +1,19 @@
-Put voice.wav into Audacity and applied the following changes -
-  1. Transposing the audio down 12 semitones.
-  2. Slowing it down to 50%.
-  3. Reversing it.
+# Q2 — Backwards (Audio Manipulation)
 
-We got a legible audio sample which said - "The flag. Take the first letter of each word. Bravo. Victor Open Bracket. Tango. India. Mike. Echo Underscore. Foxtrot. Lima. India. Papa Close Bracket. End of flag."
+**Round 2 · Bits & Volts**
 
-Which is = BV{TIME_FLIP}
+## What it does
+Decoded a hidden message in `voice.wav` by applying audio transformations in Audacity.
+
+## Approach
+
+Applied in sequence:
+1. Transpose down **12 semitones**
+2. Slow to **50% speed**
+3. **Reverse** the audio
+
+The resulting audio said the flag letter-by-letter using NATO phonetic alphabet.
+
+## Flag
+
+`BV{TIME_FLIP}`
