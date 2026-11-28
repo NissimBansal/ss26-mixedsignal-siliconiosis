@@ -11,6 +11,10 @@ Builds a 6-bit bipolar DAC. Output = `(code − 32) × 50 mV`.
 | Resistors | 10 kΩ, 20 kΩ (E24) |
 | Reference | VREF = 3.2 V |
 
+## Circuit
+
+![Circuit](Q2_block_diagram.png)
+
 ## Output
 
 ![Simulation Output](Siliconiosis_Q2.png)

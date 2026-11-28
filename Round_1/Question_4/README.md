@@ -14,6 +14,10 @@ Brain guess → DAC → Comparator → Answer back to Brain
 | Op-amps | 1 |
 | Resistors | 10 kΩ, 20 kΩ, 30 kΩ (E24) |
 
+## Circuit
+
+![Circuit](Q4_block_diagram.png)
+
 ## Output
 
 ![Simulation Output](Siliconiosis_Q4.png)

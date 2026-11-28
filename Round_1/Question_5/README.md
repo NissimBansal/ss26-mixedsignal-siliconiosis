@@ -14,6 +14,10 @@ practice.wav → Q4 ADC → 6-bit codes → Q2 DAC → out.wav
 | Resistors | E24 series |
 | Capacitors | Used for filtering |
 
+## Circuit
+
+![Circuit](Q5_block_diagram.png)
+
 ## Output
 
 ![Simulation Output](Siliconiosis_Q5.png)
