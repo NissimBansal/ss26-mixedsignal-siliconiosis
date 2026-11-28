@@ -1,0 +1,55 @@
+LTspice 24.1.10 for Windows
+Circuit: D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round1\Q3\Siliconiosis_Q3_bonus.net
+Start Time: Sat Nov 28 12:22:53 2026
+solver = Normal
+Maximum thread count: 24
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+Gmin = 1.07374
+Gmin = 0.115292
+Gmin = 0.0123794
+Gmin = 0.00132923
+Gmin = 0.000142725
+Gmin = 1.5325e-05
+Gmin = 1.6455e-06
+Gmin = 1.76685e-07
+Gmin = 1.89714e-08
+Gmin = 2.03704e-09
+Gmin = 2.18725e-10
+Gmin = 2.34854e-11
+Gmin = 2.52173e-12
+Gmin = 2.70769e-13
+Gmin = 0
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 0.187 seconds.
+
+Files loaded:
+D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round1\Q3\Siliconiosis_Q3_bonus.net
+C:\Users\Nissim\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+
+v1: V(vin)=0.205074648145 at 0.00205074645189
+v2: V(vin)=0.605028489371 at 0.0060502848465
+v3: V(vin)=1.00504494387 at 0.0100504493479
+v4: V(vin)=1.40500515649 at 0.0140500517076
+v5: V(vin)=1.8050073082 at 0.0180500735042
+v6: V(vin)=2.20501308913 at 0.0220501304236
+v7: V(vin)=2.60502002356 at 0.0260501999419
+lo1: V(t1)=-4.99998908742 at 0.0005
+lo2: V(t2)=-4.99998956425 at 0.0005
+lo3: V(t3)=-4.99998950958 at 0.0005
+lo4: V(t4)=-4.99998950958 at 0.0005
+lo5: V(t5)=-4.99998950958 at 0.0005
+lo6: V(t6)=-4.99998950958 at 0.0005
+lo7: V(t7)=-4.99998950958 at 0.0005
+hi1: V(t1)=4.99998950958 at 0.0315
+hi2: V(t2)=4.99998950958 at 0.0315
+hi3: V(t3)=4.99998950958 at 0.0315
+hi4: V(t4)=4.99998950958 at 0.0315
+hi5: V(t5)=4.99998950958 at 0.0315
+hi6: V(t6)=4.99998930309 at 0.0315
+hi7: V(t7)=4.99998879221 at 0.0315

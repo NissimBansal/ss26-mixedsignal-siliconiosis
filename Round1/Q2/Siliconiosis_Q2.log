@@ -1,0 +1,98 @@
+LTspice 24.1.10 for Windows
+Circuit: D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round1\Q2\Siliconiosis_Q2.net
+Start Time: Sat Nov 28 12:19:55 2026
+solver = Normal
+Maximum thread count: 24
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+Gmin = 1.07374
+Gmin = 0.115292
+Gmin = 0.0123794
+Gmin = 0.00132923
+Gmin = 0.000142725
+Gmin = 1.5325e-05
+Gmin = 1.6455e-06
+Gmin = 1.76685e-07
+Gmin = 1.89714e-08
+Gmin = 2.03704e-09
+Gmin = 2.18725e-10
+Gmin = 2.34854e-11
+Gmin = 2.52173e-12
+Gmin = 2.70769e-13
+Gmin = 0
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 0.111 seconds.
+
+Files loaded:
+D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round1\Q2\Siliconiosis_Q2.net
+C:\Users\Nissim\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+
+c0: V(out)=-1.59999680519 at 2e-05
+c1: V(out)=-1.54952559041 at 4.5e-05
+c2: V(out)=-1.4995226386 at 7e-05
+c3: V(out)=-1.44953079804 at 9.5e-05
+c4: V(out)=-1.39953800072 at 0.00012
+c5: V(out)=-1.34955018698 at 0.000145
+c6: V(out)=-1.29955749522 at 0.00017
+c7: V(out)=-1.24956575358 at 0.000195
+c8: V(out)=-1.19957319822 at 0.00022
+c9: V(out)=-1.15055643428 at 0.000245
+c10: V(out)=-1.0995593901 at 0.00027
+c11: V(out)=-1.04955624706 at 0.000295
+c12: V(out)=-1.00060628549 at 0.00032
+c13: V(out)=-0.949996236462 at 0.000345
+c14: V(out)=-0.899592874327 at 0.00037
+c15: V(out)=-0.849813893256 at 0.000395
+c16: V(out)=-0.800668193042 at 0.00042
+c17: V(out)=-0.749536819316 at 0.000445
+c18: V(out)=-0.699581560278 at 0.00047
+c19: V(out)=-0.650621886721 at 0.000495
+c20: V(out)=-0.600624399832 at 0.00052
+c21: V(out)=-0.54952426791 at 0.000545
+c22: V(out)=-0.500586593404 at 0.00057
+c23: V(out)=-0.449696278147 at 0.000595
+c24: V(out)=-0.399704449051 at 0.00062
+c25: V(out)=-0.349713088225 at 0.000645
+c26: V(out)=-0.299721371407 at 0.00067
+c27: V(out)=-0.249730062796 at 0.000695
+c28: V(out)=-0.199736444932 at 0.00072
+c29: V(out)=-0.149745178466 at 0.000745
+c30: V(out)=-0.0997536568577 at 0.00077
+c31: V(out)=-0.0497620670247 at 0.000795
+c32: V(out)=0.000230369776784 at 0.00082
+c33: V(out)=0.0502324352695 at 0.000845
+c34: V(out)=0.100247334346 at 0.00087
+c35: V(out)=0.150256683188 at 0.000895
+c36: V(out)=0.200266230156 at 0.00092
+c37: V(out)=0.250273464899 at 0.000945
+c38: V(out)=0.300282861307 at 0.00097
+c39: V(out)=0.35029200885 at 0.000995
+c40: V(out)=0.400301396717 at 0.00102
+c41: V(out)=0.45031050525 at 0.001045
+c42: V(out)=0.500316283096 at 0.00107
+c43: V(out)=0.550325198874 at 0.001095
+c44: V(out)=0.600334368573 at 0.00112
+c45: V(out)=0.650343298728 at 0.001145
+c46: V(out)=0.700352427958 at 0.00117
+c47: V(out)=0.750361293916 at 0.001195
+c48: V(out)=0.799438839624 at 0.00122
+c49: V(out)=0.85047087518 at 0.001245
+c50: V(out)=0.89940292351 at 0.00127
+c51: V(out)=0.949406241676 at 0.001295
+c52: V(out)=0.999436225815 at 0.00132
+c53: V(out)=1.04943942109 at 0.001345
+c54: V(out)=1.10043961847 at 0.00137
+c55: V(out)=1.1494856344 at 0.001395
+c56: V(out)=1.19973353467 at 0.00142
+c57: V(out)=1.25043251544 at 0.001445
+c58: V(out)=1.30044107712 at 0.00147
+c59: V(out)=1.35044914495 at 0.001495
+c60: V(out)=1.40045741703 at 0.00152
+c61: V(out)=1.45047544321 at 0.001545
+c62: V(out)=1.50049502845 at 0.00157
+c63: V(out)=1.55051404101 at 0.001595
