@@ -1,6 +1,6 @@
 LTspice 24.1.10 for Windows
-Circuit: D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round1\Q5\Siliconiosis_Q5.net
-Start Time: Sat Nov 28 12:29:44 2026
+Circuit: D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round_1\Question_5\Siliconiosis_Q5.net
+Start Time: Sat Nov 28 17:04:26 2026
 solver = Normal
 Maximum thread count: 24
 tnom = 27
@@ -26,9 +26,9 @@ Gmin = 2.70769e-13
 Gmin = 0
 Gmin stepping succeeded in finding the operating point.
 
-Total elapsed time: 287.837 seconds.
+Total elapsed time: 163.183 seconds.
 
 Files loaded:
-D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round1\Q5\Siliconiosis_Q5.net
+D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round_1\Question_5\Siliconiosis_Q5.net
 C:\Users\Nissim\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
 
