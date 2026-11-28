@@ -1,4 +1,4 @@
-Putting our Q2 DAC into the circuit and opening bracon_out.wav in Audacity gives - 
+Putting our Q2 DAC into the circuit and opening beacon_out.wav in Audacity gives - 
 
 ![FLAG](Siliconiosis_beacon.png)
 
