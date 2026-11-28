@@ -10,24 +10,24 @@ LTspice-based mixed-signal design challenge — building DACs, ADCs, and audio c
 
 | Question | Title | Description |
 |----------|-------|-------------|
-| [Q1](Round1/Q1/) | 4-bit DAC | Binary code → 0–3 V in 0.2 V steps |
-| [Q2](Round1/Q2/) | 6-bit Bipolar DAC | 6-bit code → ±1.6 V bipolar output |
-| [Q3](Round1/Q3/) | 3-bit Flash ADC | Voltage → 7 comparator outputs |
-| [Q4](Round1/Q4/) | 6-bit SAR ADC | SAR loop using Q2 DAC as the judge |
-| [Q5](Round1/Q5/) | Song Loop | Full audio codec: Q4 ADC + Q2 DAC |
+| [Question_1](Round_1/Question_1/) | 4-bit DAC | Binary code → 0–3 V in 0.2 V steps |
+| [Question_2](Round_1/Question_2/) | 6-bit Bipolar DAC | 6-bit code → ±1.6 V bipolar output |
+| [Question_3](Round_1/Question_3/) | 3-bit Flash ADC | Voltage → 7 comparator outputs |
+| [Question_4](Round_1/Question_4/) | 6-bit SAR ADC | SAR loop using Q2 DAC as the judge |
+| [Question_5](Round_1/Question_5/) | Song Loop | Full audio codec: Q4 ADC + Q2 DAC |
 
 ---
 
 ## Round 2 · Signal Puzzles
 
-| Challenge | Title | Requires |
-|-----------|-------|----------|
-| [01](Round2/01_look_closer/) | Look Closer | Audacity spectrogram |
-| [02](Round2/02_backwards/) | Backwards | Audacity audio transforms |
-| [03](Round2/03_hex_painter/) | Hex Painter | Q1 DAC × 2 |
-| [04](Round2/04_octal_meter/) | Octal Meter | Q3 Flash ADC |
-| [05](Round2/05_bipolar_beacon/) | Bipolar Beacon | Q2 Bipolar DAC |
-| [06](Round2/06_song_loop/) | Song Loop | Q4 ADC + Q2 DAC |
+| Question | Title | Requires |
+|----------|-------|----------|
+| [Question_1](Round_2/Question_1/) | Look Closer | Audacity spectrogram |
+| [Question_2](Round_2/Question_2/) | Backwards | Audacity audio transforms |
+| [Question_3](Round_2/Question_3/) | Hex Painter | Q1 DAC × 2 |
+| [Question_4](Round_2/Question_4/) | Octal Meter | Q3 Flash ADC |
+| [Question_5](Round_2/Question_5/) | Bipolar Beacon | Q2 Bipolar DAC |
+| [Question_6](Round_2/Question_6/) | Song Loop | Q4 ADC + Q2 DAC |
 
 ---
 
