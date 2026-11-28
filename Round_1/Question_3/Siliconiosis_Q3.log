@@ -1,6 +1,6 @@
 LTspice 24.1.10 for Windows
-Circuit: D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round1\Q3\Siliconiosis_Q3.net
-Start Time: Sat Nov 28 12:21:48 2026
+Circuit: D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round_1\Question_3\Siliconiosis_Q3.net
+Start Time: Sat Nov 28 16:15:25 2026
 solver = Normal
 Maximum thread count: 24
 tnom = 27
@@ -13,35 +13,32 @@ Gmin = 1.07374
 Gmin = 0.115292
 Gmin = 0.0123794
 Gmin = 0.00132923
-vernier = 0.5
-vernier = 0.25
-Gmin = 0.000278759
-vernier = 0.125
-vernier = 0.0625
-vernier = 0.03125
-vernier = 0.015625
-vernier = 0.0078125
-vernier = 0.00390625
-vernier = 0.00195312
-vernier = 0.000976562
-vernier = 0.000488281
-Gmin = 0
+Gmin = 0.000142725
+Gmin = 1.5325e-05
+Gmin = 1.6455e-06
+Gmin = 1.76685e-07
+Gmin = 1.89714e-08
+Gmin = 2.03704e-09
+Gmin = 2.18725e-10
+Gmin = 2.34854e-11
+Gmin = 2.52173e-12
+Gmin = 2.70769e-13
 Gmin = 0
 Gmin stepping succeeded in finding the operating point.
 
-Total elapsed time: 0.328 seconds.
+Total elapsed time: 0.347 seconds.
 
 Files loaded:
-D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round1\Q3\Siliconiosis_Q3.net
+D:\Studies\GitHub Stuff\ss26-mixedsignal-siliconiosis\Round_1\Question_3\Siliconiosis_Q3.net
 C:\Users\Nissim\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
 
-v1: V(vin)=0.404971449476 at 0.00404971451696
-v2: V(vin)=0.804910163727 at 0.00804910146064
-v3: V(vin)=1.20483362085 at 0.0120483360383
-v4: V(vin)=1.6047965326 at 0.0160479650462
-v5: V(vin)=2.00479210077 at 0.020047921704
-v6: V(vin)=2.4048287076 at 0.0240482869026
-v7: V(vin)=2.80493218477 at 0.0280493213174
+v1: V(vin)=0.405074509558 at 0.00405074514776
+v2: V(vin)=0.805036300786 at 0.00805036299756
+v3: V(vin)=1.20505220929 at 0.0120505216283
+v4: V(vin)=1.60504865167 at 0.0160504864386
+v5: V(vin)=2.00502551631 at 0.020050255605
+v6: V(vin)=2.40504562632 at 0.0240504561595
+v7: V(vin)=2.80504569161 at 0.0280504575505
 lo1: V(t1)=-4.99998903275 at 0.0005
 lo2: V(t2)=-4.99998950958 at 0.0005
 lo3: V(t3)=-4.99998950958 at 0.0005
@@ -54,5 +51,5 @@ hi2: V(t2)=4.99998950958 at 0.0315
 hi3: V(t3)=4.99998950958 at 0.0315
 hi4: V(t4)=4.99998950958 at 0.0315
 hi5: V(t5)=4.99998950958 at 0.0315
-hi6: V(t6)=4.99998917576 at 0.0315
-hi7: V(t7)=4.99998688601 at 0.0315
+hi6: V(t6)=4.99998906294 at 0.0315
+hi7: V(t7)=4.99999614261 at 0.0315
