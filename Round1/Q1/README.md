@@ -26,3 +26,7 @@ $$\text{OUT} = \text{code} \times 0.2\text{ V}$$
 |------|-------------|
 | `Siliconiosis_Q1.asc` | LTspice circuit |
 | `Siliconiosis_Q1.png` | Simulation output |
+
+## Simulation Output
+
+![Simulation Output](Siliconiosis_Q1.png)
