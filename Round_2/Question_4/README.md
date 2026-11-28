@@ -7,7 +7,7 @@ Plugged Q3 Flash ADC into the circuit. Log output digit voltages → converted o
 | Component | Detail |
 |-----------|--------|
 | Op-amps | 7 (Q3 Flash ADC comparators) |
-| Resistors | 10 kΩ ladder (E24) |
+| Resistors | 1 kΩ ladder (E24) |
 
 ## Output
 

@@ -8,7 +8,7 @@ Builds a 3-bit flash ADC. Output `Tk` goes HIGH when `VIN > k × 0.4 V`.
 |-----------|--------|
 | Topology | Parallel comparator bank |
 | Op-amps | 7 (open-loop comparators) |
-| Resistors | 10 kΩ ladder (E24) |
+| Resistors | 1 kΩ ladder (E24) |
 
 ## Circuit
 
