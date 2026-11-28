@@ -1,31 +1,23 @@
-# Q5 · Song Loop: Sound → ADC → DAC → Sound
+# Q5 — Song Loop
 
-> **Bits & Volts — Round 1**
+**Round 1 · Bits & Volts**
 
-## Overview
-
-Wire your **Q4 ADC** and **Q2 DAC** together into a full audio codec chain. A short song is sampled at **8000 samples/sec** as 6-bit numbers, then reconstructed back to audio. The goal is to maximise signal fidelity (SNR).
+Chains Q4 (SAR ADC) and Q2 (Bipolar DAC) into a full audio codec.
 
 ```
-song.wav → Q4 SAR ADC → 6-bit codes → Q2 Bipolar DAC → out.wav
+practice.wav → Q4 ADC → 6-bit codes → Q2 DAC → out.wav
 ```
 
-## What's new
+| Component | Detail |
+|-----------|--------|
+| Op-amps | 2 (1× comparator + 1× DAC buffer) |
+| Resistors | E24 series |
+| Capacitors | Used for filtering |
 
-- Real audio input instead of test patterns
-- Capacitors allowed (first time in the event)
-- Up to **6 op-amps** total across both converters
-- Open-ended: any improvement raises the SNR
+## Circuit
 
-## Files
+![Circuit](Q5_block_diagram.png)
 
-| File | Description |
-|------|-------------|
-| `Siliconiosis_Q5.asc` | LTspice circuit |
-| `Siliconiosis_Q5.png` | Simulation output |
-| `practice.wav` | Input audio |
-| `out.wav` | Reconstructed audio output |
-
-## Simulation Output
+## Output
 
 ![Simulation Output](Siliconiosis_Q5.png)

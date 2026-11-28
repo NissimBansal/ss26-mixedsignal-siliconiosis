@@ -1,3 +1,9 @@
-Putting the audio file hiss.wav into Audacity and toggling the spectral view outputs this.
+# Q1 — Look Closer
+
+**Round 2 · Bits & Volts**
+
+Opened `hiss.wav` in Audacity, switched to spectrogram view — flag was visible in the frequency domain.
+
+## Output
 
 ![FLAG](FLAG.png)

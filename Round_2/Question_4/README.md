@@ -1,7 +1,14 @@
-Putting our Q3 flash ADC into the circuit and hitting run gives us this as the output log - 
+# Q4 — Octal Meter
+
+**Round 2 · Bits & Volts**
+
+Plugged Q3 Flash ADC into the circuit. Log output digit voltages → converted octal → ASCII = flag.
+
+| Component | Detail |
+|-----------|--------|
+| Op-amps | 7 (Q3 Flash ADC comparators) |
+| Resistors | 10 kΩ ladder (E24) |
+
+## Output
 
 ![FLAG](Siliconiosis_octal_meter.png)
-
-We put the text through AI to just get the values of V(digit). Then we converted it into ASCII using octal-to-ASCII to get -
-
-BV{0CT4L_R34D}

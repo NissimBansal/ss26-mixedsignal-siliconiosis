@@ -1,32 +1,20 @@
-# Q2 · 6-bit Bipolar DAC
+# Q2 — 6-bit Bipolar DAC
 
-> **Bits & Volts — Round 1**
+**Round 1 · Bits & Volts**
 
-## Overview
+Builds a 6-bit bipolar DAC. Output = `(code − 32) × 50 mV`.
 
-Build a 6-bit bipolar DAC in LTspice. Takes a 6-bit input `D5…D0` and produces:
+| Component | Detail |
+|-----------|--------|
+| Topology | R-2R Ladder + inverting summing amp |
+| Op-amps | 1 |
+| Resistors | 10 kΩ, 20 kΩ (E24) |
+| Reference | VREF = 3.2 V |
 
-$$\text{OUT} = (\text{code} - 32) \times 50\text{ mV}$$
+## Circuit
 
-| Code | Output   |
-|------|----------|
-| 0    | −1.60 V  |
-| 32   |  0.00 V  |
-| 63   | +1.55 V  |
+![Circuit](Q2_block_diagram.png)
 
-## Constraints
-
-- Load: **10 kΩ**
-- Reference: **VREF = 3.2 V** provided
-- Components: **E24 resistors only**, up to **3 op-amps**
-
-## Files
-
-| File | Description |
-|------|-------------|
-| `Siliconiosis_Q2.asc` | LTspice circuit |
-| `Siliconiosis_Q2.png` | Simulation output |
-
-## Simulation Output
+## Output
 
 ![Simulation Output](Siliconiosis_Q2.png)
